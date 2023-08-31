@@ -5,18 +5,18 @@ C		Limb check was removed
 C		This only displays maplets with images
 
 
-== Overview ==
+## Overview 
  * Creates a 360x180 grid.  It samples all the landmarks and identifies which grids they cover.  Outputs both number of landmarks and the best GSD for that grid.
 
-== Setup ==
+## Setup 
  * Standard SPC directory
 
-== Input ==
+## Input 
  * Minimum and maximum GSD for the landmarks to be considered [in km]
 
 
 
-== Output ==
+## Output 
  * Best GSD in ASCII matrix
  * Number of maplets for each grid element in ASCII matrix
 
